@@ -1,8 +1,10 @@
-нояб. 10, 2025 10:34:24 AM org.example.cipher.CaesarCipher2_3tasks <clinit>
+груд. 06, 2025 10:48:25 ПП org.example.cipher.CaesarCipher2_3tasks <clinit>
 CONFIG: Логгер налаштовано (рівень CONFIG).
-нояб. 10, 2025 10:34:24 AM org.example.cipher.CaesarCipher2_3tasks main
+груд. 06, 2025 10:48:25 ПП org.example.cipher.CaesarCipher2_3tasks main
 INFO: Запуск програми 'Шифр Цезаря'
-нояб. 10, 2025 10:34:37 AM org.example.cipher.CaesarCipher2_3tasks selectLanguage
+груд. 06, 2025 10:48:28 ПП org.example.cipher.CaesarCipher2_3tasks selectLanguage
 INFO: Обрана мова: Українська (uk)
-нояб. 10, 2025 10:34:41 AM org.example.cipher.CaesarCipher2_3tasks main
+груд. 06, 2025 10:48:35 ПП org.example.cipher.CaesarCipher2_3tasks processFile
+INFO: Розшифрування... -> decrypted.txt з ключем: b
+груд. 06, 2025 10:48:40 ПП org.example.cipher.CaesarCipher2_3tasks main
 INFO: Програма завершила роботу.

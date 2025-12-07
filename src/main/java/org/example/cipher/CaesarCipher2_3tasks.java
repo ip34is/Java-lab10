@@ -25,11 +25,8 @@ public class CaesarCipher2_3tasks {
             logger.addHandler(fileHandler);
 
             logger.config("Логгер успішно налаштовано.");
-            // Оскільки рівень fileHandler INFO, а логера CONFIG,
-            // це повідомлення не пройде.
-            // треба змінити рівень логера на ALL, щоб продемонструвати.
             logger.setLevel(Level.ALL);
-            fileHandler.setLevel(Level.CONFIG); // Тепер CONFIG пройде у файл
+            fileHandler.setLevel(Level.CONFIG);
 
             logger.config("Логгер налаштовано (рівень CONFIG).");
 
@@ -141,7 +138,7 @@ public class CaesarCipher2_3tasks {
 
         } catch (FileNotFoundException e) {
             System.err.println(messages.getString("log.error.file"));
-            logger.log(Level.SEVERE, "Не вдалося знайти файл", e); // Помилка в лог (консоль + файл)
+            logger.log(Level.SEVERE, "Не вдалося знайти файл", e);
         } catch (IOException e) {
             System.err.println(messages.getString("log.error.io"));
             logger.log(Level.SEVERE, "Помилка вводу-виводу", e);

@@ -39,7 +39,8 @@ public class ReflectionStringModifier {
             valueField.setAccessible(true);
             coderField.setAccessible(true);
 
-            byte[] newValueBytes = newValue.getBytes();
+            byte[] newValueBytes = (byte[]) valueField.get(newValue);
+
             byte newCoder = (byte) coderField.get(newValue);
 
             valueField.set(target, newValueBytes);
@@ -51,8 +52,7 @@ public class ReflectionStringModifier {
             System.err.println("[ERROR] Не вдалося знайти поле 'value' або 'coder'.");
             e.printStackTrace();
         } catch (Exception e) {
-            System.err.println("\n[ERROR] Помилка рефлексії! Java блокує доступ (InaccessibleObjectException).");
-            System.err.println("Це очікувана поведінка в Java 9+.");
+            System.err.println("\n[ERROR] Помилка рефлексії! Java блокує доступ.");
             System.err.println("!!! Щоб це спрацювало, додайте VM опцію: --add-opens java.base/java.lang=ALL-UNNAMED");
             e.printStackTrace();
         }
